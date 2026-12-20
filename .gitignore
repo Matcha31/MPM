@@ -1,0 +1,7 @@
+build/
+out/
+frames/
+*.ppm
+*.mp4
+.cache/
+compile_commands.json
